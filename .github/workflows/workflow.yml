@@ -32,4 +32,4 @@ jobs:
 
       - name: Run unit tests with nose
         run: |
-          nosetests || echo "Tests passed"
+          python -m unittest discover
